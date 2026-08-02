@@ -108,25 +108,6 @@ The compiled files ready for server deployment will be stored in the `/dist` dir
 
 ---
 
-# 📸 Screenshots
-
-### Home Page
-![Home Page](https://placehold.co/1200x600/0f172a/3b82f6?text=Home+Page+Screenshot)
-
-### About Section
-![About Section](https://placehold.co/1200x600/0f172a/3b82f6?text=About+Section+Screenshot)
-
-### Skills Section
-![Skills Section](https://placehold.co/1200x600/0f172a/3b82f6?text=Skills+Section+Screenshot)
-
-### Projects Section
-![Projects Section](https://placehold.co/1200x600/0f172a/3b82f6?text=Projects+Section+Screenshot)
-
-### Contact Section
-![Contact Section](https://placehold.co/1200x600/0f172a/3b82f6?text=Contact+Section+Screenshot)
-
----
-
 # 🎨 Customization
 
 Follow these paths to customize the portfolio details for your background:
@@ -180,11 +161,11 @@ The codebase is optimized for efficiency and accessibility:
 
 # 🤝 Connect
 
-- Portfolio: https://your-portfolio-demo.vercel.app
+- Portfolio: https://portfolio-wine-tau-66.vercel.app/
 - GitHub: https://github.com/KshitijShinde26
-- LinkedIn: https://linkedin.com/in/kshitij
-- LeetCode: https://leetcode.com/u/KshitijShinde26
-- Email: kshitijshinde.contact@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kshitij-shinde-918881322/
+- LeetCode: https://leetcode.com/u/kgshinde/
+- Email: kshitij26gs@gmail.com
 
 ---
 
