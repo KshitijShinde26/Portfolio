@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Sparkles, ExternalLink, MessageSquareCode } from 'lucide-react';
+import { Sparkles, MessageSquareCode } from 'lucide-react';
 
 const GithubIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
@@ -182,24 +182,15 @@ export default function FeaturedProject() {
                 ))}
               </div>
 
-              <div className="flex gap-4">
+              <div className="flex justify-center w-full">
                 <a
                   href="https://github.com/KshitijShinde26"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-xs font-semibold text-gray-300 hover:text-white transition-colors bg-white/5 border border-white/10 hover:border-white/20 px-4 py-2 rounded-lg"
+                  className="flex items-center justify-center gap-2.5 text-xs font-semibold text-gray-300 hover:text-white transition-colors bg-white/5 border border-white/10 hover:border-white/20 px-6 py-2.5 rounded-lg w-full max-w-xs"
                 >
                   <GithubIcon className="w-4 h-4" />
                   <span>GitHub Repository</span>
-                </a>
-                <a
-                  href="https://github.com/KshitijShinde26"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-xs font-semibold text-blue-400 hover:text-blue-300 transition-colors bg-blue-500/10 border border-blue-500/25 hover:border-blue-500/40 px-4 py-2 rounded-lg"
-                >
-                  <ExternalLink className="w-4 h-4" />
-                  <span>Live Sandbox Demo</span>
                 </a>
               </div>
             </div>

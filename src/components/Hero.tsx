@@ -137,7 +137,7 @@ export default function Hero({
             {/* Small Floating Micro Badge on image */}
             <div className="absolute bottom-2.5 right-6 bg-[#0c0c16]/90 border border-white/10 px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-lg shadow-black/50 hover:border-blue-400/50 transition-colors">
               <MessageSquareCode className="w-3.5 h-3.5 text-blue-400" />
-              <span className="text-[10px] text-gray-300 font-mono">System.out.println()</span>
+              <span className="text-[10px] text-gray-300 font-mono whitespace-nowrap">Kshitij Shinde</span>
             </div>
           </div>
         </motion.div>
