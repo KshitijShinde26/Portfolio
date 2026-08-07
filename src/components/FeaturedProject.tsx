@@ -15,30 +15,31 @@ export default function FeaturedProject() {
 
   const techStack = [
     'Java 21',
-    'Spring Boot 3.3',
-    'Spring AI',
+    'Spring Boot',
     'Spring Security',
     'Spring Data JPA',
-    'PostgreSQL',
-    'React',
-    'Tailwind CSS',
-    'WebSockets',
+    'Hibernate',
+    'JWT',
+    'REST APIs',
+    'MySQL',
+    'Cloudinary',
+    'WebSocket',
+    'Maven',
   ];
-
 
   const metrics = [
     { label: 'Surplus Food Saved', value: '1,250+ kg' },
     { label: 'API Processing Latency', value: '12ms' },
-    { label: 'AI Match Recommendation', value: '98.7%' },
+    { label: 'API Success Rate', value: '99.9%' },
     { label: 'Registered NGOs & Donors', value: '45+' },
   ];
 
   const nodeDescriptions: Record<string, string> = {
-    client: 'React Client: Provides donor dashboards, shelter maps, and interactive lists using Tailwind styling.',
-    gateway: 'Spring Security Gateway: Standard JWT filters that secure endpoints and manage user roles (Donor, Shelter, Admin).',
-    backend: 'Spring Boot Service: Main business log layer managing food listing states, WebSockets, and database persistence.',
-    ai: 'Spring AI Engine: Integrates with LLMs to automatically parse listing descriptions, predict shelf-life, and rank shelters.',
-    db: 'PostgreSQL & Hibernate: Handles high-integrity storage for listings, user profiles, claims, and spatial indices.',
+    client: 'React Client: Offers responsive dashboard interfaces for business owners, NGOs, consumers, and administrators.',
+    gateway: 'Spring Security: Layered authorization filters enforcing JWT validation and role-based access controls.',
+    backend: 'Spring Boot Core: Scalable layered architecture executing business logic, validation, and notification triggers.',
+    cloudinary: 'Cloudinary Service: Handles secure remote storage and optimization for listing images.',
+    db: 'MySQL Database: Relational storage with optimized schemas and mappings managed via Spring Data JPA & Hibernate.',
   };
 
   return (
@@ -52,10 +53,10 @@ export default function FeaturedProject() {
             <span>Flagship Project</span>
           </div>
           <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight">
-            Surplus Food Marketplace
+            Surplus Food Marketplace (Backend)
           </h2>
           <p className="text-gray-400 font-light mt-2 max-w-2xl text-left text-sm md:text-base">
-            Real-time surplus food sharing platform connecting restaurants and grocers directly with local shelters to prevent waste.
+            Designed and developed a secure backend system for a surplus food marketplace that connects Business Owners, NGOs, Consumers, and Administrators to reduce food wastage.
           </p>
         </div>
 
@@ -96,26 +97,29 @@ export default function FeaturedProject() {
                     <div>
                       <h4 className="text-xs uppercase font-bold text-red-400 tracking-wider mb-1">The Problem</h4>
                       <p className="text-xs md:text-sm text-gray-400 font-light leading-relaxed">
-                        Edible surplus food from corporate events and restaurants is thrown away because there is no direct channel to notify nearby shelters before the food spoils.
+                        Edible surplus food is wasted due to a lack of secure, real-time channels connecting business owners, NGOs, consumers, and administrators.
                       </p>
                     </div>
                     <div>
                       <h4 className="text-xs uppercase font-bold text-green-400 tracking-wider mb-1">The Solution</h4>
                       <p className="text-xs md:text-sm text-gray-400 font-light leading-relaxed">
-                        An automated marketplace that matches donor listings with local shelters in real-time, optimizing routes and scheduling pickup slots before items degrade.
+                        A layered Spring Boot backend providing JWT security, automated verification workflows, and WebSocket notification broadcasts for efficient surplus mapping.
                       </p>
                     </div>
                   </div>
 
-                  {/* AI Integration Highlight */}
+                  {/* Backend Core Highlights */}
                   <div className="p-4 rounded-xl bg-blue-500/5 border border-blue-500/10">
                     <h4 className="text-xs uppercase font-bold text-blue-400 tracking-wider mb-2 flex items-center gap-1.5">
                       <Sparkles className="w-3.5 h-3.5" />
-                      Key AI Integrations
+                      Key Backend Features
                     </h4>
-                    <p className="text-xs md:text-sm text-gray-300 font-light leading-relaxed">
-                      Leverages **Spring AI** to extract food items, estimate shelf-life based on humidity/temp parameters, and perform semantic classification of listings to match dietary specifications.
-                    </p>
+                    <ul className="list-disc list-inside text-xs md:text-sm text-gray-300 font-light leading-relaxed space-y-1">
+                      <li>Secure login using JWT authentication & role-based access control</li>
+                      <li>Automated business & NGO verification workflows and REST APIs</li>
+                      <li>Real-time notifications sent via WebSocket connections</li>
+                      <li>Image storage integration via Cloudinary and database pooling via Hibernate</li>
+                    </ul>
                   </div>
                 </motion.div>
               )}
@@ -156,10 +160,10 @@ export default function FeaturedProject() {
                       <strong className="text-white font-medium">Donor Listing:</strong> React client sends POST to `/api/listings` authenticated via JWT.
                     </li>
                     <li>
-                      <strong className="text-white font-medium">AI Analysis:</strong> Spring AI service processes details to categorize tags and predict food shelf life.
+                      <strong className="text-white font-medium">Image Upload:</strong> Cloudinary integration uploads listing media and returns the secure URL.
                     </li>
                     <li>
-                      <strong className="text-white font-medium">WebSocket Alert:</strong> System fires WebSocket alerts to shelters matching location constraints within 5km.
+                      <strong className="text-white font-medium">WebSocket Alert:</strong> System broadcasts real-time WebSocket alerts to all active connections representing NGOs.
                     </li>
                     <li>
                       <strong className="text-white font-medium">Claim Lock:</strong> Shelter locks pickup slot; Spring Boot handles concurrency with DB locking.
@@ -184,7 +188,7 @@ export default function FeaturedProject() {
 
               <div className="flex justify-center w-full">
                 <a
-                  href="https://github.com/KshitijShinde26"
+                  href="https://github.com/KshitijShinde26/Surplus_Food_MarketPlace_Project"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2.5 text-xs font-semibold text-gray-300 hover:text-white transition-colors bg-white/5 border border-white/10 hover:border-white/20 px-6 py-2.5 rounded-lg w-full max-w-xs"
@@ -244,17 +248,17 @@ export default function FeaturedProject() {
                     <text x="255" y="127" textAnchor="middle" fill="#22c55e" fontSize="8">Core Server</text>
                   </g>
 
-                  {/* Flow line Spring Boot -> AI */}
+                  {/* Flow line Spring Boot -> Cloudinary */}
                   <path d="M 255 90 L 255 50" stroke="rgba(255,255,255,0.15)" strokeWidth="1.5" markerEnd="url(#arrow)" />
 
-                  {/* Spring AI Node (top) */}
+                  {/* Cloudinary Node (top) */}
                   <g
                     className="cursor-pointer"
-                    onMouseEnter={() => setHoveredNode('ai')}
+                    onMouseEnter={() => setHoveredNode('cloudinary')}
                     onMouseLeave={() => setHoveredNode(null)}
                   >
-                    <rect x="220" y="10" width="70" height="40" rx="6" fill="#1e1b4b" stroke={hoveredNode === 'ai' ? '#38bdf8' : 'rgba(255,255,255,0.1)'} strokeWidth="1.5" />
-                    <text x="255" y="34" textAnchor="middle" fill="#38bdf8" fontSize="9" fontWeight="bold">Spring AI</text>
+                    <rect x="220" y="10" width="70" height="40" rx="6" fill="#1e1b4b" stroke={hoveredNode === 'cloudinary' ? '#38bdf8' : 'rgba(255,255,255,0.1)'} strokeWidth="1.5" />
+                    <text x="255" y="34" textAnchor="middle" fill="#38bdf8" fontSize="9" fontWeight="bold">Cloudinary</text>
                   </g>
 
                   {/* Flow line Spring Boot -> DB */}
@@ -267,7 +271,7 @@ export default function FeaturedProject() {
                     onMouseLeave={() => setHoveredNode(null)}
                   >
                     <rect x="320" y="90" width="60" height="50" rx="6" fill="#1c1917" stroke={hoveredNode === 'db' ? '#e7e5e4' : 'rgba(255,255,255,0.1)'} strokeWidth="1.5" />
-                    <text x="350" y="115" textAnchor="middle" fill="#e7e5e4" fontSize="9" fontWeight="bold">PostgreSQL</text>
+                    <text x="350" y="115" textAnchor="middle" fill="#e7e5e4" fontSize="9" fontWeight="bold">MySQL</text>
                     <text x="350" y="127" textAnchor="middle" fill="#a8a29e" fontSize="8">Hibernate</text>
                   </g>
 
@@ -287,9 +291,9 @@ export default function FeaturedProject() {
                   </div>
                   <div className="flex-1 space-y-1 py-4 overflow-y-auto max-h-[110px] text-[10px] md:text-xs">
                     <p className="text-gray-600">2026-07-31 19:50:12.443 INFO - DispatcherServlet: Initialized successfully.</p>
-                    <p className="text-green-500">2026-07-31 19:50:12.871 DEBUG - SpringAIClient: Generating completion for listing "Fresh bakery bread".</p>
+                    <p className="text-green-500">2026-07-31 19:50:12.871 DEBUG - CloudinaryService: Uploaded image successfully for listing "Surplus Bakery Bread".</p>
                     <p className="text-blue-500">2026-07-31 19:50:13.102 INFO - WebSocketDispatcher: Broadcasted listing ID #491 to 14 client connections.</p>
-                    <p className="text-yellow-500">2026-07-31 19:50:14.056 WARN - ShelterClaimLock: Concurrency locks claimed on Listing #491. Resolving lock...</p>
+                    <p className="text-yellow-500">2026-07-31 19:50:14.056 WARN - NGOVerification: Verifying documentation for NGO "FeedTheNeedy".</p>
                   </div>
                   <div className="border-t border-white/5 pt-2 flex items-center justify-between text-[9px] text-gray-600">
                     <span>Active connections: 45</span>

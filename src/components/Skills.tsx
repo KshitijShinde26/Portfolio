@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Cpu, Terminal, Laptop, Wrench, Shield } from 'lucide-react';
+import { Cpu, Terminal, Wrench, Shield, Database, BookOpen } from 'lucide-react';
 
 const skillCategories = [
   {
@@ -7,32 +7,40 @@ const skillCategories = [
     icon: Terminal,
     color: 'from-blue-500/20 to-blue-600/10',
     borderColor: 'group-hover:border-blue-400/30',
-    skills: ['Java', 'JavaScript', 'SQL', 'HTML', 'CSS'],
+    skills: ['Java', 'SQL', 'C', 'Python'],
     score: 0.9, // for radar
   },
   {
-    title: 'Backend Ecosystem',
+    title: 'Backend',
     icon: Cpu,
     color: 'from-purple-500/20 to-purple-600/10',
     borderColor: 'group-hover:border-purple-400/30',
-    skills: ['Spring Boot', 'Spring Security', 'Spring Data JPA', 'Hibernate', 'REST APIs', 'JWT', 'Spring AI'],
+    skills: ['Spring Boot', 'Spring Security', 'Spring Data JPA', 'Hibernate', 'REST APIs', 'JWT Authentication', 'Maven'],
     score: 0.88,
   },
   {
-    title: 'Frontend Client',
-    icon: Laptop,
+    title: 'Database',
+    icon: Database,
     color: 'from-pink-500/20 to-pink-600/10',
     borderColor: 'group-hover:border-pink-400/30',
-    skills: ['React', 'Material UI', 'Tailwind CSS', 'Chart.js', 'Framer Motion'],
-    score: 0.78,
+    skills: ['MySQL', 'PostgreSQL', 'MongoDB'],
+    score: 0.85,
   },
   {
-    title: 'Tools & DevOps',
+    title: 'Tools',
     icon: Wrench,
     color: 'from-green-500/20 to-green-600/10',
     borderColor: 'group-hover:border-green-400/30',
-    skills: ['Git', 'GitHub', 'Postman', 'Maven', 'Vercel', 'Render'],
+    skills: ['Git', 'GitHub', 'Postman', 'VS Code', 'Eclipse'],
     score: 0.82,
+  },
+  {
+    title: 'Other',
+    icon: BookOpen,
+    color: 'from-amber-500/20 to-amber-600/10',
+    borderColor: 'group-hover:border-amber-400/30',
+    skills: ['Data Structures & Algorithms', 'OOP', 'DBMS', 'Operating Systems', 'Computer Networks'],
+    score: 0.84,
   },
 ];
 

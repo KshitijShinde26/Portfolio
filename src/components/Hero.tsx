@@ -60,11 +60,11 @@ export default function Hero({
           >
             Building{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-blue-500 to-purple-500">
-              Intelligent
+              Secure & Scalable
             </span>{' '}
-            Full Stack Applications with{' '}
+            Backend Systems as a{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 font-semibold text-glow-purple">
-              Java & AI
+              Java Backend Developer
             </span>
           </motion.h1>
 
@@ -73,7 +73,7 @@ export default function Hero({
             variants={itemVariants}
             className="text-gray-400 text-base sm:text-lg max-w-xl leading-relaxed font-sans font-light"
           >
-            I build scalable backend architectures, interactive web interfaces, and AI-powered workflows using Java, Spring Boot, Spring AI, React, PostgreSQL, and cloud deployments.
+            Building secure, scalable and high-performance backend applications using Java, Spring Boot, Spring Security and REST APIs.
           </motion.p>
 
           {/* Actions */}

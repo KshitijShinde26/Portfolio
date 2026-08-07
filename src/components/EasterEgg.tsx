@@ -7,7 +7,7 @@ export default function EasterEgg({ isOpen, onClose }: { isOpen: boolean; onClos
     '        KSHITIJ SHINDE - RECRUITER PORTAL v1.0.0   ',
     '==================================================',
     'Welcome, Recruiter! Type "help" to see all commands.',
-    'System: Java 21, Spring Boot, Spring AI connected.',
+    'System: Java 21, Spring Boot, Spring Security, MySQL connected.',
     ''
   ]);
   const [inputVal, setInputVal] = useState('');
@@ -50,7 +50,7 @@ export default function EasterEgg({ isOpen, onClose }: { isOpen: boolean; onClos
           'Available commands:',
           '  help      - Display this help manual',
           '  about     - Learn about Kshitij’s professional mission',
-          '  skills    - View Java, AI, and Frontend stack breakdown',
+          '  skills    - View Java, Backend, and Database stack breakdown',
           '  hire      - Generate instant hiring contract parameters',
           '  quiz      - Start the "Recruiter Alignment Quiz" (Easter Egg)',
           '  matrix    - Load digital rain background sequence',
@@ -61,15 +61,15 @@ export default function EasterEgg({ isOpen, onClose }: { isOpen: boolean; onClos
       case 'about':
         response = [
           'Name: Kshitij Shinde',
-          'Title: AI-Enabled Full Stack Java Developer',
+          'Title: Java Backend Developer',
           'Education: 3rd Year Information Technology Engineering',
-          'Vision: Building production backend systems with Spring Boot combined',
-          '        with intelligence layer from Spring AI, LangChain, or LLMs.'
+          'Vision: Building secure, high-performance backend systems with Java,',
+          '        Spring Boot, Spring Security, Hibernate and MySQL.'
         ];
         break;
       case 'skills':
         response = [
-          'Backend: Java, Spring Boot, Spring Security, JPA, Spring AI',
+          'Backend: Java, Spring Boot, Spring Security, JPA, Hibernate, Maven',
           'Frontend: React, JavaScript, HTML, CSS, Tailwind CSS',
           'Database: SQL, PostgreSQL, Hibernate',
           'Tools: Git, GitHub, Postman, Maven'
@@ -81,7 +81,7 @@ export default function EasterEgg({ isOpen, onClose }: { isOpen: boolean; onClos
           '---------------------------------------',
           '  [✓] Passion for Scalable Code: YES',
           '  [✓] Full Stack Competency: YES',
-          '  [✓] AI Integration Capability: YES',
+          '  [✓] Database & Security Optimization: YES',
           '  [✓] Ready for Internships/Roles: YES',
           '---------------------------------------',
           'Recommendation: Add Kshitij to the interview loop immediately.'

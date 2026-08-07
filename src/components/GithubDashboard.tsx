@@ -10,9 +10,8 @@ const GithubIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 const pinnedRepos = [
   {
-    name: 'surplus-food-marketplace',
-    desc: 'Real-time surplus food donation engine linking local restaurants with shelters. Implemented with Spring Boot + WebSockets + Spring AI.',
-
+    name: 'surplus-food-marketplace-backend',
+    desc: 'Secure backend system for a surplus food marketplace that connects businesses and NGOs to minimize waste. Implemented with Spring Boot, Spring Security, Hibernate, MySQL, and WebSockets.',
     lang: 'Java',
     langColor: 'bg-green-600',
     stars: 48,
@@ -27,8 +26,8 @@ const pinnedRepos = [
     forks: 7,
   },
   {
-    name: 'ai-java-agent-rag',
-    desc: 'Spring AI application orchestrating vector retrieval augmented generation (RAG) directly querying custom pgvector PostgreSQL database endpoints.',
+    name: 'distributed-task-queue',
+    desc: 'Lightweight distributed execution engine built with Java and Spring Boot, leveraging Redis for state persistence and asynchronous task queuing.',
     lang: 'Java',
     langColor: 'bg-green-600',
     stars: 28,

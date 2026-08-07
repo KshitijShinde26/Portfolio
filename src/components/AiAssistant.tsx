@@ -14,25 +14,25 @@ interface SuggestionPrompt {
   icon: string;
 }
 
-// 38 high-quality prompts and answers classified by categories
+// 32 high-quality prompts and answers classified by categories (removed AI category and prompt)
 const promptsData: SuggestionPrompt[] = [
   // 📌 About Me
   {
     category: 'About Me',
     question: 'Tell me about Kshitij.',
-    answer: 'Kshitij Shinde is an IT engineering student specializing in Java backend development and AI integration. He is passionate about building production-grade software.',
+    answer: 'Kshitij Shinde is an IT engineering student specializing in Java backend development, Spring Boot, Spring Security, Hibernate, and MySQL. He is passionate about building production-grade software.',
     icon: '👤'
   },
   {
     category: 'About Me',
     question: 'Who are you?',
-    answer: 'I am a Full Stack Java Developer and a third-year IT engineering student. I build robust backends with Spring Boot and modern frontends with React.',
+    answer: 'I am a Java Backend Developer and a third-year IT engineering student. I build robust backends with Spring Boot, Spring Security, Hibernate, MySQL, and REST APIs.',
     icon: '💡'
   },
   {
     category: 'About Me',
     question: 'What are your career goals?',
-    answer: 'My goal is to work as an AI-native Full Stack Java Developer, focusing on high-throughput backend services, security integrations, and deploying AI models into business workflows.',
+    answer: 'My goal is to work as a Java Backend Developer, focusing on high-throughput backend services, security integrations, API designs, and database performance optimizations.',
     icon: '🎯'
   },
   {
@@ -52,7 +52,7 @@ const promptsData: SuggestionPrompt[] = [
   {
     category: 'Skills',
     question: 'What is your tech stack?',
-    answer: 'My core stack includes Java, Spring Boot, Spring Security (JWT), Hibernate, PostgreSQL, SQL, JavaScript, React, Tailwind CSS, and Git/Maven.',
+    answer: 'My core stack includes Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MySQL, PostgreSQL, REST APIs, and tools like Maven, Git, and Postman.',
     icon: '⚙️'
   },
   {
@@ -64,7 +64,7 @@ const promptsData: SuggestionPrompt[] = [
   {
     category: 'Skills',
     question: 'What Spring Boot features have you used?',
-    answer: 'I work with Spring MVC, Spring Security (stateless JWT authentication), Spring Data JPA, Spring AI (LLM chat orchestration), and WebSockets.',
+    answer: 'I work with Spring MVC, Spring Security (stateless JWT authentication), Spring Data JPA, Hibernate ORM, and WebSockets.',
     icon: '🍃'
   },
   {
@@ -76,7 +76,7 @@ const promptsData: SuggestionPrompt[] = [
   {
     category: 'Skills',
     question: 'What databases have you worked with?',
-    answer: 'I primarily use PostgreSQL and relational databases. I write optimized SQL queries, manage database schema migrations, and work with Hibernate\'s entity mappings.',
+    answer: 'I use MySQL and PostgreSQL. I write optimized SQL queries, manage database schema migrations, and work with Hibernate\'s entity mappings.',
     icon: '🗄️'
   },
   {
@@ -90,19 +90,19 @@ const promptsData: SuggestionPrompt[] = [
   {
     category: 'Projects',
     question: 'Tell me about your Surplus Food Marketplace.',
-    answer: 'It is a real-time marketplace and donation mapping engine connecting food businesses (donors) with shelters (claimers) to minimize food waste.',
+    answer: 'It is a real-time marketplace and donation mapping engine connecting food businesses (donors) with shelters (NGOs). I developed the backend with Spring Boot, Spring Security, Hibernate, MySQL, Cloudinary, and WebSockets.',
     icon: '🍕'
   },
   {
     category: 'Projects',
     question: 'Show your flagship project.',
-    answer: 'My flagship project is the Real-Time Surplus Food Marketplace. It showcases my full stack skills (Spring Boot, Postgres, WebSockets, React) and Spring AI integrations.',
+    answer: 'My flagship project is the Surplus Food Marketplace (Backend). It showcases my backend skills (Spring Boot, Spring Security, JWT, MySQL, Hibernate, Cloudinary, and WebSockets).',
     icon: '🏆'
   },
   {
     category: 'Projects',
     question: 'Explain your project architecture.',
-    answer: 'It uses a React client, a Spring Boot gateway and resource server, PostgreSQL for database storage, WebSockets for notification broadcasting, and Spring AI for processing descriptions.',
+    answer: 'It uses a Spring Boot core, MySQL for relational database storage, WebSockets for notification broadcasting, Cloudinary for image upload, and Spring Security with JWT filters.',
     icon: '🏗️'
   },
   {
@@ -113,54 +113,16 @@ const promptsData: SuggestionPrompt[] = [
   },
   {
     category: 'Projects',
-    question: 'What AI features did you implement?',
-    answer: 'Using Spring AI, I implemented automated food shelf-life classification from listing details, semantic search for local food items, and matching recommendations.',
-    icon: '🧠'
-  },
-  {
-    category: 'Projects',
     question: 'What problems does your project solve?',
     answer: 'It solves the operational gap between food donors and shelters. It replaces manual coordination with automated real-time matching and route indicators.',
     icon: '✅'
-  },
-
-  // 🤖 AI
-  {
-    category: 'AI',
-    question: 'How do you use AI in your projects?',
-    answer: 'I use Spring AI to integrate Large Language Models (LLMs) into my Java backend code, performing structured data extraction, classification, and vector indexing.',
-    icon: '🤖'
-  },
-  {
-    category: 'AI',
-    question: 'What is Spring AI?',
-    answer: 'Spring AI is an official Spring framework project that provides a standardized interface for interacting with various AI models, vector stores, and prompt templates.',
-    icon: '🌱'
-  },
-  {
-    category: 'AI',
-    question: 'What LLMs have you worked with?',
-    answer: 'I have integrated OpenAI (GPT-4), Anthropic (Claude), and Ollama (for local model deployments) inside Spring Boot apps.',
-    icon: '💬'
-  },
-  {
-    category: 'AI',
-    question: 'What AI skills are you currently learning?',
-    answer: 'I am exploring Retrieval-Augmented Generation (RAG) frameworks, embedding models, Vector Stores (like pgvector), and multi-agent system designs.',
-    icon: '📖'
-  },
-  {
-    category: 'AI',
-    question: 'How would you build an AI agent?',
-    answer: 'An AI agent requires: a base LLM, a system prompt defining goals, database vector memory, tools (APIs it can call), and a feedback control loop.',
-    icon: '🧩'
   },
 
   // 📚 Learning
   {
     category: 'Learning',
     question: 'What are you learning now?',
-    answer: 'Currently learning Spring Cloud for microservices distribution, Docker containers, and optimizing database indices for large relational datasets.',
+    answer: 'Currently learning Docker containerization, AWS deployments, and microservices architectures.',
     icon: '⚡'
   },
   {
@@ -172,13 +134,13 @@ const promptsData: SuggestionPrompt[] = [
   {
     category: 'Learning',
     question: 'What courses are you currently taking?',
-    answer: 'I am taking advanced courses on system design, database internals, and integrating custom vector databases in Spring applications.',
+    answer: 'I am taking advanced courses on system design, database internals, and enterprise backend engineering in Spring.',
     icon: '🎓'
   },
   {
     category: 'Learning',
     question: 'What technologies are next on your roadmap?',
-    answer: 'My roadmap includes Docker/Kubernetes container orchestration, AWS cloud deployments, and advanced RAG prompt optimizations.',
+    answer: 'My roadmap includes Docker/Kubernetes container orchestration, AWS cloud deployments, and advanced microservices development.',
     icon: '🗺️'
   },
 
@@ -212,7 +174,7 @@ const promptsData: SuggestionPrompt[] = [
   {
     category: 'Career',
     question: 'Why should we hire you?',
-    answer: 'I have solid foundational skills in Java, databases, and React. More importantly, I have a product-driven mindset: I write documentation, test edge cases, and think about performance.',
+    answer: 'I have solid foundational skills in Java, databases, and API development. More importantly, I have a product-driven mindset: I write documentation, test edge cases, and think about performance.',
     icon: '🤝'
   },
   {
@@ -230,7 +192,7 @@ const promptsData: SuggestionPrompt[] = [
   {
     category: 'Career',
     question: 'What value can you bring to a team?',
-    answer: 'I bring fresh, AI-native development perspectives, rigorous testing habits, clean code principles, and an eagerness to pick up new tools and systems.',
+    answer: 'I bring backend development experience, rigorous testing habits, clean code principles, and an eagerness to pick up new tools and systems.',
     icon: '➕'
   },
 
@@ -244,7 +206,7 @@ const promptsData: SuggestionPrompt[] = [
   {
     category: 'Contact',
     question: 'Show your resume.',
-    answer: 'Click the \'Download Resume\' button in the contact section or the navbar, or click the download CTA in this chat to fetch my resume.pdf.',
+    answer: 'Click the \'Download Resume\' button in the contact section or the portfolio navbar to fetch my resume.pdf.',
     icon: '📁'
   },
   {
@@ -264,7 +226,7 @@ const promptsData: SuggestionPrompt[] = [
 export default function AiAssistant() {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<ChatMessage[]>([
-    { sender: 'ai', text: 'Hello! I am Kshitij’s AI Assistant. Select a preset question below or type your own query!' }
+    { sender: 'ai', text: 'Hello! I am Kshitij’s Portfolio Assistant. Select a preset question below or type your own query!' }
   ]);
   const [isTyping, setIsTyping] = useState(false);
   const [inputValue, setInputValue] = useState('');
@@ -310,7 +272,7 @@ export default function AiAssistant() {
       return 'Kshitij has advanced skills in Java 21, object-oriented design, multithreading, and RESTful web service optimization.';
     }
     if (cleanInput.includes('spring')) {
-      return 'He works with Spring Boot, Spring Security (stateless JWT), Spring Data JPA, and Spring AI integrations.';
+      return 'He works with Spring Boot, Spring Security (stateless JWT), Spring Data JPA, and Hibernate ORM.';
     }
     if (cleanInput.includes('react')) {
       return 'He builds responsive clients using React, TypeScript, and modern styling libraries like Tailwind CSS.';
@@ -319,10 +281,10 @@ export default function AiAssistant() {
       return 'You can download Kshitij’s resume.pdf directly from the portfolio navbar or contact sections.';
     }
     if (cleanInput.includes('project')) {
-      return 'His flagship project is the Real-Time Surplus Food Marketplace, featuring Spring Boot and Spring AI matching engines.';
+      return 'His flagship project is the Surplus Food Marketplace (Backend), featuring Spring Boot, Spring Security, MySQL, Hibernate and WebSockets.';
     }
     
-    return `I'm Kshitij’s AI Assistant. I can answer queries about Kshitij’s Java skills, Spring Boot development, or his flagship projects. Try selecting one of the suggested prompts!`;
+    return `I'm Kshitij’s Portfolio Assistant. I can answer queries about Kshitij’s Java skills, Spring Boot development, or his flagship projects. Try selecting one of the suggested prompts!`;
   };
 
   const handleSendMessage = (textToSend: string) => {
@@ -348,7 +310,7 @@ export default function AiAssistant() {
     handleSendMessage(question);
   };
 
-  const categories = ['All', 'About Me', 'Skills', 'Projects', 'AI', 'Learning', 'Stats', 'Career', 'Contact'];
+  const categories = ['All', 'About Me', 'Skills', 'Projects', 'Learning', 'Stats', 'Career', 'Contact'];
 
   // Filtering suggested prompts
   const filteredPrompts = promptsData.filter((p) => {
@@ -397,7 +359,7 @@ export default function AiAssistant() {
                   <Bot className="w-4 h-4 text-blue-400" />
                 </div>
                 <div>
-                  <h3 className="text-xs font-semibold text-white">AI Portfolio Assistant</h3>
+                  <h3 className="text-xs font-semibold text-white">Portfolio Assistant</h3>
                   <span className="text-[9px] text-green-400 font-mono flex items-center gap-1">
                     <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse inline-block" />
                     Online
@@ -465,7 +427,7 @@ export default function AiAssistant() {
                       onClick={() => setIsDrawerOpen(true)}
                       className="text-blue-400 hover:text-blue-300 font-bold transition-colors lowercase cursor-pointer"
                     >
-                      Explore all 38 suggestions &gt;
+                      Explore all 32 suggestions &gt;
                     </button>
                   </div>
                   <div className="flex flex-col gap-1.5">
@@ -488,7 +450,7 @@ export default function AiAssistant() {
               <div className="flex items-center gap-2">
                 <input
                   type="text"
-                  placeholder="Ask Kshitij's AI anything..."
+                  placeholder="Ask Kshitij's Assistant anything..."
                   value={inputValue}
                   onChange={(e) => setInputValue(e.target.value)}
                   onKeyDown={(e) => {

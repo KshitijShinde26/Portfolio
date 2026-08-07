@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Terminal, Compass, Sparkles } from 'lucide-react';
+import { Terminal, Compass, Shield } from 'lucide-react';
 
 export default function About() {
   const cardData = [
@@ -9,9 +9,9 @@ export default function About() {
       desc: 'Java provides absolute predictability, strict typing, and outstanding concurrent execution (virtual threads!). It is the ultimate foundation for building large-scale, bulletproof enterprise backend architectures.',
     },
     {
-      icon: Sparkles,
-      title: 'Why AI?',
-      desc: 'AI is redefining how users interact with software. Using Spring AI, I build applications that don’t just store and retrieve data, but reason over it, execute intelligent workflows, and automate matching tasks.',
+      icon: Shield,
+      title: 'Spring Boot & Security',
+      desc: 'Spring Boot simplifies enterprise configurations, while Spring Security enforces stateless authentication (JWT) and role-based access control, securing API resources from unauthorized access.',
     },
   ];
 
@@ -35,13 +35,13 @@ export default function About() {
           {/* Narrative Column */}
           <div className="lg:col-span-7 text-left space-y-6 text-gray-400 font-light leading-relaxed text-sm md:text-base">
             <p>
-              I am a third-year Information Technology Engineering student with an intense focus on backend scalability and modern frontends. I spend my time exploring database indexing, concurrent request handling, and RESTful API structures.
+              I'm Kshitij Shinde, a Third-Year Information Technology Engineering student passionate about backend software development. I specialize in Java, Spring Boot, Spring Security, Hibernate, REST APIs, and MySQL.
             </p>
             <p>
-              My engineering philosophy revolves around <strong className="text-white font-medium">quality</strong> and <strong className="text-white font-medium">completeness</strong>. I believe that writing code is only 30% of the job—the other 70% is designing robust schemas, configuring secure gateways, testing edge cases, and building intuitive user flows.
+              I enjoy designing scalable backend architectures, implementing secure authentication systems, optimizing databases, and solving challenging problems through Data Structures & Algorithms.
             </p>
             <p>
-              Currently, I am looking to bring this mindset to forward-thinking engineering teams where I can design high-performance Spring Boot architectures and create responsive React clients that solve concrete customer problems.
+              Currently, I am looking to bring this passion to forward-thinking software development teams where I can contribute to high-throughput backend services and collaborate on solving complex technical challenges.
             </p>
 
             <div className="pt-4 grid grid-cols-2 gap-4">
@@ -50,7 +50,7 @@ export default function About() {
                 <p className="text-xs text-gray-500 uppercase font-semibold mt-1">IT Engineering Student</p>
               </div>
               <div className="glass-panel p-4 border border-white/5">
-                <p className="text-2xl font-bold text-blue-400 tracking-tight">Java + AI</p>
+                <p className="text-2xl font-bold text-blue-400 tracking-tight">Java & Spring</p>
                 <p className="text-xs text-gray-500 uppercase font-semibold mt-1">Primary Core Stack</p>
               </div>
             </div>

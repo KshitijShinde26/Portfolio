@@ -40,7 +40,7 @@ export default function CommandPalette({
     {
       id: 'section-about',
       title: 'Go to About Me',
-      subtitle: 'Read about Kshitij’s background, why Java & AI',
+      subtitle: 'Read about Kshitij’s background and backend development story',
       category: 'Navigation',
       icon: FileText,
       action: () => { onNavigate('about'); onClose(); }

@@ -3,9 +3,9 @@ import { useEffect, useState } from 'react';
 const consoleLines = [
   'Initializing Java Virtual Machine (JVM)...',
   'Scanning d:/Portfolio/src/main/java/com/kshitij...',
-  'Loading dependencies [Spring Boot 3.3.1, Spring AI, React 19]...',
-  'Connecting to SurplusFoodMarketplaceDatabase (PostgreSQL)...',
-  'Initializing Spring AI Vector Store & Chat Client...',
+  'Loading dependencies [Spring Boot 3.3.1, Spring Security, Hibernate]...',
+  'Connecting to SurplusFoodMarketplaceDatabase (MySQL)...',
+  'Initializing Database Connection Pools & HikariCP...',
   'Compiling KshitijShinde.java (12 classes success)...',
   'Starting KshitijPortfolioApplication on port 8080...',
   'Ready! Rendered premium portfolio interface in 143ms.'
